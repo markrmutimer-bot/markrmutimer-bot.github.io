@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mutley Mutimer">
+<meta property="og:title" content="Mutley Mutimer">
+<meta property="og:description" content="London DJ covering Disco to Techno and all the weird stuff in between. Home Sessions, mixes and bookings.">
+<meta property="og:url" content="https://markrmutimer-bot.github.io/">
+<meta property="og:image" content="https://markrmutimer-bot.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://markrmutimer-bot.github.io/img/share.jpg">
+<style>
+:root { color-scheme: dark; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; font-size: 14px; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>Mutley Mutimer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Mutley Mutimer: London DJ playing Italo, disco, electro, trance, techno, house, funk and Detroit. Home Sessions, Thoughts mixes and bookings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Yellowtail&display=swap">
+<style>
+/* Layout: one long club-flyer scroll. Neon wordmark over the booth photo, then mixes, production, bookings. Single dark theme by choice: it's a basement. */
+:root {
+  color-scheme: dark;
+  --ground: #12070a;      /* basement black, tinted oxblood */
+  --ground-2: #1d0b10;    /* raised panels */
+  --smoke: #3a1820;       /* rules, borders */
+  --ink: #f6e9e4;         /* main text, warm white */
+  --ink-dim: #b89a98;     /* secondary text */
+  --neon: #ff3d5a;        /* the sign */
+  --neon-hot: #ffd2c8;    /* tube core */
+  --violet: #9b6bff;      /* the laser, used once */
+  --f-display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --f-script: "Yellowtail", "Brush Script MT", cursive;
+  --f-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --wrap: 1180px;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+}
+* { box-sizing: border-box; }
+html { background: var(--ground); scroll-behavior: smooth; }
+body { background: var(--ground); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--neon); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+/* ---------- top bar ---------- */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--ground); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: color-mix(in srgb, var(--ground) 82%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--smoke); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+.bar .mark { font-family: var(--f-display); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; font-size: 18px; }
+.bar nav { display: flex; gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
+.bar nav a { font-family: var(--f-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: var(--ink-dim); }
+.bar nav a:hover { color: var(--neon); }
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--smoke); }
+.hero img.bg { position: absolute; top: 0; bottom: 0; left: 20%; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 55% 40%; z-index: -2; filter: saturate(1.1);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%); mask-image: linear-gradient(90deg, transparent 0, #000 22%); }
+.hero .flare { position: absolute; inset: 0; z-index: 0; pointer-events: none; mix-blend-mode: screen;
+  background:
+    radial-gradient(circle at 6% 34%, rgba(190,24,44,.55) 0, rgba(150,14,32,.28) 9%, transparent 30%),
+    radial-gradient(ellipse 60% 3px at 22% 34%, rgba(255,90,100,.35), transparent 70%),
+    radial-gradient(circle at 19% 44%, rgba(170,20,40,.22) 0, rgba(170,20,40,.22) 2.6%, transparent 3.1%),
+    radial-gradient(circle at 29% 55%, transparent 4.2%, rgba(200,40,60,.14) 4.8%, transparent 5.6%),
+    radial-gradient(circle at 37% 63%, rgba(140,16,34,.2) 0, transparent 7%);
+  filter: blur(1.5px); }
+.hero .wrap { position: relative; z-index: 1; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(270deg, rgba(18,7,10,.2) 0%, rgba(18,7,10,.5) 50%, rgba(18,7,10,.9) 100%), linear-gradient(0deg, var(--ground) 0%, transparent 35%); }
+.hero .wrap { min-height: clamp(520px, 78vh, 760px); display: grid; align-content: end; justify-items: start; padding-block: 72px 56px; text-align: left; }
+.wordmark { display: grid; justify-items: start; line-height: .9; }
+.wordmark .script { font-family: var(--f-script); font-weight: 400; font-size: clamp(76px, 15vw, 176px); color: var(--neon-hot); letter-spacing: .01em; padding-right: .08em;
+  text-shadow: 0 0 4px #fff, 0 0 10px var(--neon), 0 0 22px var(--neon), 0 0 48px var(--neon), 0 0 90px rgba(255,61,90,.55); }
+.wordmark .block { font-family: var(--f-display); font-weight: 900; font-size: clamp(40px, 7.4vw, 92px); letter-spacing: .32em; margin-right: -.32em; color: var(--ink); margin-top: .12em;
+  text-shadow: 0 0 2px #fff, 0 0 14px rgba(255,61,90,.7); }
+@media (prefers-reduced-motion: no-preference) {
+  .wordmark .script { animation: flicker 5.5s infinite steps(1); }
+  @keyframes flicker { 0%, 100% { opacity: 1; } 2% { opacity: .55; } 3% { opacity: 1; } 47% { opacity: 1; } 48% { opacity: .7; } 49% { opacity: 1; } }
+}
+.hero .tag { margin-top: 24px; max-width: 30ch; font-size: clamp(18px, 2vw, 22px); line-height: 1.4; font-weight: 500; color: var(--ink); text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+.hero .tag b { color: var(--neon); font-weight: 500; }
+.ctas { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-start; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; font-family: var(--f-display); font-weight: 800; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; border: 1.5px solid var(--neon); color: var(--ink); background: rgba(18,7,10,.55); transition: background .2s, box-shadow .2s; }
+.btn:hover { background: var(--neon); color: var(--ground); box-shadow: 0 0 28px rgba(255,61,90,.6); }
+.btn.solid { background: var(--neon); color: var(--ground); }
+.btn.solid:hover { background: var(--neon-hot); }
+
+/* ---------- sections ---------- */
+section { padding-block: clamp(64px, 9vw, 112px); }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 32px; margin-bottom: 40px; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--neon); }
+h2 { font-family: var(--f-display); font-weight: 900; text-transform: uppercase; font-size: clamp(48px, 8vw, 96px); line-height: .92; letter-spacing: .01em; margin-top: 10px; }
+.head p { max-width: 46ch; color: var(--ink-dim); }
+
+/* about */
+.about .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
+.about .pics { position: relative; aspect-ratio: 1 / 1.08; max-width: 100%; }
+.about .pics img { position: absolute; display: block; object-fit: cover; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+.about .pics .portrait { inset: 0 18% 14% 0; width: 82%; height: 86%; }
+.about .pics .sketch { right: 0; bottom: 0; width: 44%; aspect-ratio: 3/4; height: auto; transform: rotate(4deg); border: 8px solid #f3eee6; }
+.about .copy { min-width: 0; display: grid; gap: 18px; max-width: 58ch; }
+.about .copy .lede { font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; font-weight: 500; }
+.about .copy p:not(.lede) { color: var(--ink-dim); }
+.about figcaption { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-dim); margin-top: 14px; }
+
+.crates { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.crates li { font-family: var(--f-display); font-weight: 800; font-size: 20px; letter-spacing: .06em; text-transform: uppercase; padding: 4px 12px; border: 1.5px solid var(--smoke); transition: border-color .2s, color .2s, box-shadow .2s; }
+.crates li:hover { border-color: var(--neon); color: var(--neon-hot); box-shadow: 0 0 18px rgba(255,61,90,.45); }
+
+/* home sessions */
+.mixes { background: var(--ground-2); border-block: 1px solid var(--smoke); }
+.mix-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 20px; list-style: none; margin: 0; padding: 0; }
+.mix a { display: grid; gap: 12px; text-decoration: none; }
+.mix .cover { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--smoke); max-width: 100%; }
+.mix .cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease, filter .3s; }
+.mix .cover::after { content: "▶ Watch"; position: absolute; left: 12px; bottom: 12px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 6px 10px; background: var(--neon); color: var(--ground); opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s; }
+.mix a:hover .cover img { transform: scale(1.04); filter: brightness(.8); }
+.mix a:hover .cover::after, .mix a:focus-visible .cover::after { opacity: 1; transform: none; }
+.mix .meta { display: grid; gap: 2px; }
+.mix .num { font-family: var(--f-mono); font-size: 12px; color: var(--neon); letter-spacing: .1em; }
+.mix .name { font-family: var(--f-display); font-weight: 800; font-size: 24px; line-height: 1.05; text-transform: uppercase; letter-spacing: .02em; }
+.mix .note { font-size: 14px; color: var(--ink-dim); line-height: 1.45; }
+
+/* thoughts */
+.thoughts-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0; }
+.thought a { display: block; text-decoration: none; }
+.thought img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform .35s, box-shadow .35s; }
+.thought a:hover img { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 0 1.5px var(--neon); }
+.thought span { display: block; margin-top: 10px; font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-dim); }
+
+/* production */
+.tracks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.track { border: 1px solid var(--smoke); background: var(--ground-2); padding: 28px; display: grid; gap: 18px; position: relative; overflow: hidden; }
+.track h3 { font-family: var(--f-display); font-weight: 900; font-size: clamp(40px, 5vw, 60px); text-transform: uppercase; line-height: .9; }
+.track .status { justify-self: start; font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 5px 9px; border: 1px solid var(--neon); color: var(--neon); }
+.player { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; gap: 8px 16px; align-items: center; }
+.play { grid-row: 1 / 3; width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--neon); color: var(--ground); display: grid; place-items: center; cursor: pointer; transition: box-shadow .2s, transform .15s; }
+.play:hover { box-shadow: 0 0 26px rgba(255,61,90,.65); transform: scale(1.05); }
+.play svg { width: 24px; height: 24px; fill: currentColor; }
+.play .i-pause, .track.playing .play .i-play { display: none; }
+.track.playing .play .i-pause { display: inline; }
+.wave { position: relative; height: 64px; min-width: 0; }
+.wave canvas { display: block; width: 100%; height: 100%; }
+.seek { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.seek:focus-visible + * , .wave:focus-within { outline: 2px solid var(--neon); outline-offset: 4px; }
+.time { font-family: var(--f-mono); font-size: 12px; color: var(--ink-dim); font-variant-numeric: tabular-nums; }
+.track.playing { border-color: var(--neon); box-shadow: 0 0 40px rgba(255,61,90,.18); }
+
+/* plugin */
+.plugin { background: var(--ground-2); border-block: 1px solid var(--smoke); }
+.plugin .grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.plugin .copy { display: grid; gap: 22px; min-width: 0; }
+.plugin .lede { font-size: clamp(20px, 2.2vw, 25px); line-height: 1.4; font-weight: 500; max-width: 34ch; }
+.plugin .free { display: inline-block; font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 5px 9px; background: var(--neon); color: var(--ground); justify-self: start; }
+.feat { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.feat li { display: grid; grid-template-columns: 14px 1fr; gap: 12px; color: var(--ink-dim); }
+.feat li::before { content: ""; width: 8px; height: 8px; margin-top: .55em; background: var(--neon); box-shadow: 0 0 10px var(--neon); }
+.dl { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.dl .btn { font-size: 20px; }
+.dl .meta { font-family: var(--f-mono); font-size: 12px; color: var(--ink-dim); font-variant-numeric: tabular-nums; }
+.dl .meta a { color: var(--ink); }
+.dl-unused { font-family: var(--f-mono); font-size: 12px; color: var(--ink-dim); min-height: 1.4em; }
+.device { border: 1px solid var(--smoke); background: var(--ground); padding: 22px; display: grid; gap: 16px; box-shadow: 0 30px 70px rgba(0,0,0,.45); min-width: 0; }
+.device header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.device .dn { font-family: var(--f-display); font-weight: 900; font-size: 26px; letter-spacing: .06em; text-transform: uppercase; }
+.device .by { font-family: var(--f-mono); font-size: 11px; color: var(--ink-dim); letter-spacing: .12em; text-transform: uppercase; }
+.device canvas { display: block; width: 100%; height: 150px; border: 1px solid var(--smoke); background: #0c0406; }
+.knobs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.knob { display: grid; justify-items: center; gap: 6px; font-family: var(--f-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-dim); }
+.knob i { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--smoke); position: relative; background: radial-gradient(circle at 40% 35%, #2a1218, #12070a); }
+.knob i::after { content: ""; position: absolute; left: 50%; top: 5px; width: 2px; height: 14px; margin-left: -1px; background: var(--neon); transform-origin: 50% 17px; transform: rotate(var(--r, 0deg)); box-shadow: 0 0 6px var(--neon); }
+.how { border-top: 1px solid var(--smoke); padding-top: 4px; }
+.how summary { cursor: pointer; font-family: var(--f-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding: 12px 0; color: var(--ink); }
+.how ol { margin: 0 0 8px; padding-left: 1.3em; display: grid; gap: 8px; color: var(--ink-dim); font-size: 15px; }
+.how b { color: var(--ink); font-weight: 600; }
+.req { font-size: 14px; color: var(--ink-dim); }
+@media (max-width: 760px) { .plugin .grid { grid-template-columns: 1fr; } }
+
+/* bookings */
+.book { border-top: 1px solid var(--smoke); }
+.book .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.book .big { font-family: var(--f-display); font-weight: 900; text-transform: uppercase; font-size: clamp(54px, 9vw, 120px); line-height: .88; }
+.book .big em { font-style: normal; color: var(--neon); }
+.book .copy { display: grid; gap: 20px; min-width: 0; }
+.book .copy p { color: var(--ink-dim); }
+.handle { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.handle code { font-family: var(--f-mono); font-size: 20px; color: var(--ink); user-select: all; }
+.copybtn { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; background: none; color: var(--ink-dim); border: 1px solid var(--smoke); padding: 6px 10px; cursor: pointer; }
+.copybtn:hover { color: var(--ink); border-color: var(--ink-dim); }
+.links { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--smoke); }
+.links li { border-bottom: 1px solid var(--smoke); }
+.links a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; text-decoration: none; }
+.links a .n { font-family: var(--f-display); font-weight: 800; font-size: 26px; text-transform: uppercase; letter-spacing: .04em; transition: color .2s; }
+.links a .u { font-family: var(--f-mono); font-size: 12px; color: var(--ink-dim); overflow-wrap: anywhere; text-align: right; }
+.links a:hover .n { color: var(--neon); }
+
+footer { border-top: 1px solid var(--smoke); }
+footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: var(--f-mono); font-size: 12px; color: var(--ink-dim); letter-spacing: .06em; }
+.laser { color: var(--violet); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 980px) {
+  .mix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thoughts-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .bar nav { display: none; }
+  .about .grid, .book .grid, .tracks { grid-template-columns: 1fr; }
+  .about .pics { max-width: 460px; }
+  .hero .wrap { justify-items: start; text-align: left; }
+  .wordmark { justify-items: start; }
+  .ctas { justify-content: flex-start; }
+  .hero::after { background: linear-gradient(0deg, rgba(18,7,10,.95) 0%, rgba(18,7,10,.45) 60%, rgba(18,7,10,.2) 100%); }
+}
+@media (max-width: 480px) {
+  .thoughts-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mix-grid { gap: 24px 14px; }
+  .mix .name { font-size: 20px; }
+  }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">Mutley Mutimer</a>
+    <nav aria-label="Sections">
+      <a href="#mixes">Mixes</a>
+      <a href="#production">Production</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#book">Bookings</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Intro" style="padding-block:0">
+    <div class="flare" aria-hidden="true"></div>
+    <img class="bg" src="img/hero-booth.jpg" alt="Mutley Mutimer playing in a red-lit basement booth">
+    <div class="wrap">
+      <h1 class="wordmark" aria-label="Mutley Mutimer">
+        <span class="script">Mutley</span>
+        <span class="block">Mutimer</span>
+      </h1>
+      <p class="tag">Covering Disco to Techno and all the weird stuff in between.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#mixes">Listen to mixes</a>
+        <a class="btn" href="#book">Book me</a>
+        <a class="btn" href="https://www.instagram.com/mutley_mutimer/" target="_blank" rel="noopener">Follow me</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-h">
+    <div class="wrap grid">
+      <figure class="pics" style="margin:0">
+        <img class="portrait" src="img/portrait.jpg" alt="Mutley Mutimer head down over the decks at Bread and Butter Lounge, shot on film">
+        <img class="sketch" src="img/sketch.jpg" alt="A pen sketch of Mutley Mutimer DJing at Bread and Butter">
+      </figure>
+      <div class="copy">
+        <p class="eyebrow">About</p>
+        <h2 id="about-h">No lane. All groove.</h2>
+        <p class="lede">Italo at midnight. Detroit techno by 1am. Something properly weird from the electro crate by 2am. I'm a London DJ who goes wherever the floor will follow.</p>
+        <p>I live for the strange stuff: wonky electro, forgotten Italo, trance that shouldn't work but does, and funk that drags everyone back to the dancefloor. Nothing is planned, in the club or in the Home Sessions, so the only rule is that it keeps moving. I've also started making my own music, and the first two originals are finished.</p>
+        <ul class="crates" aria-label="What I play"><li>Italo</li><li>Disco</li><li>Electro</li><li>Trance</li><li>Techno</li><li>House</li><li>Funk</li><li>Detroit</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mixes" id="mixes" aria-labelledby="mixes-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Home Sessions · YouTube</p>
+          <h2 id="mixes-h">Home Sessions</h2>
+        </div>
+        <p>Recorded live in my flat in London. One take, no plan, no genre rules. About an hour each.</p>
+      </div>
+      <ol class="mix-grid">
+        <li class="mix"><a href="https://www.youtube.com/watch?v=GVRpJkpTCx4" target="_blank" rel="noopener"><div class="cover"><img src="img/hs08.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 08</span><span class="name">Deep Space House</span><span class="note">Deep, spacey grooves for drifting off into orbit.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=w6Uthgnv4AE" target="_blank" rel="noopener"><div class="cover"><img src="img/hs07.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 07</span><span class="name">Deep Melodic House</span><span class="note">Blinds up, slow builds, warm and rolling.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=pz0SpPcRkuY" target="_blank" rel="noopener"><div class="cover"><img src="img/hs06.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 06</span><span class="name">Chill House</span><span class="note">Easy grooves for a Sunday or a slow evening.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=p8PQUSd0bto" target="_blank" rel="noopener"><div class="cover"><img src="img/hsb2b.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">B2B with Pableeto</span><span class="name">Weird Italo Disco House</span><span class="note">My first back to back, with the Italo King himself.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=vpXkIgPwdZA" target="_blank" rel="noopener"><div class="cover"><img src="img/hs05.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 05</span><span class="name">Peak Time Techno</span><span class="note">Dark and driving, every transition on the fly.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=-0q3ssDH46k" target="_blank" rel="noopener"><div class="cover"><img src="img/hs04.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 04</span><span class="name">Trance Tech House</span><span class="note">Trancey grooves straight from the home setup.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=hGzAwKdOV4I" target="_blank" rel="noopener"><div class="cover"><img src="img/hs03.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 03</span><span class="name">Synthwave House</span><span class="note">A dystopian future city, made for Sibling Radio.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=_qtHdlednqs" target="_blank" rel="noopener"><div class="cover"><img src="img/hs02.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 02</span><span class="name">Heavy Tech House</span><span class="note">The trance and space corner of the record bag.</span></div></a></li>
+        <li class="mix"><a href="https://www.youtube.com/watch?v=6JTyvS61urU" target="_blank" rel="noopener"><div class="cover"><img src="img/hs01.jpg" alt="" loading="lazy"></div><div class="meta"><span class="num">Session 01</span><span class="name">Heavy Tech House</span><span class="note">Where it started: breaks, grooves and disco.</span></div></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="thoughts" aria-labelledby="thoughts-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Mixcloud &amp; SoundCloud</p>
+          <h2 id="thoughts-h">Thoughts series</h2>
+        </div>
+        <p>Mood mixes, each one named for the headspace it came out of. Every cover is drawn from the mix's own audio.</p>
+      </div>
+      <ul class="thoughts-row">
+        <li class="thought"><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><img src="img/melodic-thoughts-1.jpg" alt="Melodic Thoughts #1 cover" loading="lazy"><span>Melodic #1</span></a></li>
+        <li class="thought"><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><img src="img/happy-dark-thoughts-1.jpg" alt="Happy Dark Thoughts #1 cover" loading="lazy"><span>Happy Dark #1</span></a></li>
+        <li class="thought"><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><img src="img/mindful-thoughts-1.jpg" alt="Mindful Thoughts #1 cover" loading="lazy"><span>Mindful #1</span></a></li>
+        <li class="thought"><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><img src="img/chill-thoughts-1.jpg" alt="Chill Thoughts #1 cover" loading="lazy"><span>Chill #1</span></a></li>
+        <li class="thought"><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><img src="img/actual-thoughts-2.jpg" alt="Actual Thoughts #2 cover" loading="lazy"><span>Actual #2</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section class="production" id="production" aria-labelledby="production-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Production</p>
+          <h2 id="production-h">First originals</h2>
+        </div>
+        <p>My first two original tracks. They mark the point where I stopped only playing other people's records and started making my own. This is where the Mutley Mutimer sound begins, and there's more on the way.</p>
+      </div>
+      <div class="tracks">
+        <article class="track heat">
+          <span class="status">Teaser · full track coming soon</span>
+          <h3>Heat Glitch</h3>
+          <div class="player">
+            <button class="play" type="button" aria-label="Play Heat Glitch teaser"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+            <div class="wave">
+              <canvas data-peaks="0.25,0.52,0.51,0.52,0.55,0.68,0.67,0.69,0.69,1.0,0.31,0.35,0.34,0.39,0.35,0.31,0.28,0.34,0.34,0.34,0.25,0.26,0.31,0.27,0.29,0.24,0.21,0.34,0.42,0.43,0.36,0.2,0.3,0.31,0.38,0.32,0.37,0.39,0.35,0.42,0.9,0.9,0.92,0.83,0.74,0.85,0.87,0.75,0.61,0.76,0.86,0.9,0.93,0.84,0.73,0.87,0.86,0.76,0.58,0.75,0.92,0.89,0.93,0.83,0.73,0.89,0.88,0.71,0.57,0.75,0.93,0.92,0.95,0.83,0.76,0.89,0.88,0.94,0.59,0.2,0.89,0.87,0.92,0.81,0.73,0.84,0.83,0.75,0.69,0.75,0.9,0.85,0.88,0.8,0.73,0.83,0.82,0.77,0.6,0.77,0.85,0.88,0.9,0.85,0.71,0.83,0.85,0.7,0.57,0.77,0.81,0.87,0.81,0.58,0.41,0.37,0.25,0.15,0.05,0.0" aria-hidden="true"></canvas>
+              <input class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Heat Glitch position">
+            </div>
+            <span class="time"><span class="cur">0:00</span> / 0:44</span>
+          </div>
+          <audio preload="none" src="audio/heat-glitch-teaser.mp4"></audio>
+        </article>
+        <article class="track cold">
+          <span class="status">Teaser · full track coming soon</span>
+          <h3>Cold Glitch</h3>
+          <div class="player">
+            <button class="play" type="button" aria-label="Play Cold Glitch teaser"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+            <div class="wave">
+              <canvas data-peaks="0.52,1.0,0.94,0.88,0.84,0.8,0.93,0.86,0.97,0.86,0.94,0.95,0.89,0.98,0.88,0.81,0.93,0.84,0.95,0.86,0.83,0.93,0.78,0.84,0.75,0.74,0.86,0.74,0.82,0.71,0.79,0.96,0.82,0.89,0.78,0.48,0.27,0.26,0.15,0.15,0.86,0.78,0.8,0.81,0.72,0.8,0.83,0.83,0.83,0.62,0.89,0.8,0.85,0.87,0.77,0.81,0.88,0.83,0.89,0.71,0.85,0.74,0.75,0.8,0.72,0.75,0.77,0.79,0.78,0.61,0.79,0.73,0.7,0.79,0.64,0.79,0.76,0.77,0.67,0.62,0.87,0.77,0.79,0.82,0.72,0.77,0.79,0.82,0.83,0.62,0.83,0.8,0.86,0.9,0.78,0.84,0.85,0.84,0.87,0.69,0.8,0.71,0.78,0.83,0.72,0.8,0.81,0.79,0.72,0.6,0.83,0.71,0.73,0.57,0.42,0.36,0.24,0.14,0.07,0.02" aria-hidden="true"></canvas>
+              <input class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Cold Glitch position">
+            </div>
+            <span class="time"><span class="cur">0:00</span> / 0:46</span>
+          </div>
+          <audio preload="none" src="audio/cold-glitch-teaser.mp4"></audio>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="plugin" id="plugin" aria-labelledby="plugin-h">
+    <div class="wrap grid">
+      <div class="copy">
+        <p class="eyebrow">Free plugin</p>
+        <h2 id="plugin-h">Basement Side Pump</h2>
+        <p class="lede">Make your bass, pads and synths breathe with the kick. Drop it on a track and it pumps, no compressor routing needed.</p>
+        <ul class="feat">
+          <li>Lock it to the beat, or let it follow your real kick through the side chain</li>
+          <li>8 pump curves, from a smooth breath to a hard chop</li>
+          <li>Low only mode ducks just the bass end and leaves the top clear</li>
+          <li>Mix, length, rate and threshold, all saved with your project</li>
+        </ul>
+        <div class="dl">
+          <a class="btn solid" href="https://github.com/markrmutimer-bot/basement-side-pump/releases/download/v1.0.0/Basement-Side-Pump-1.0.0-mac.pkg" target="_blank" rel="noopener">Download for Mac</a>
+          <span class="meta">Free · v1.0.0 · 6.3 MB · <a href="https://github.com/markrmutimer-bot/basement-side-pump/releases" target="_blank" rel="noopener">all versions</a></span>
+        </div>
+        <p class="req">Logic Pro and GarageBand (Audio Unit) and Ableton Live (VST3). Also runs in FL Studio, Cubase, Bitwig, Reaper and Studio One. macOS 11 or later, Apple Silicon or Intel. No Windows version yet.</p>
+        <details class="how">
+          <summary>How to install</summary>
+          <ol>
+            <li>Open <b>Basement-Side-Pump-1.0.0-mac.pkg</b> from your Downloads.</li>
+            <li>If your Mac says it can't check the file, go to <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>, then open it again.</li>
+            <li>Follow the installer and enter your Mac password when asked.</li>
+            <li><b>Logic Pro:</b> Audio Units › Mutley › Basement Side Pump. Not there? Logic Pro › Settings › Plug-in Manager › Reset &amp; Rescan Selection.</li>
+            <li><b>Ableton Live:</b> Settings › Plug-ins, turn on Use VST3 Plug-in System Folders, click Rescan. It's under Plug-ins › VST3 › Mutley.</li>
+          </ol>
+        </details>
+        <details class="how">
+          <summary>Make it follow your kick</summary>
+          <ol>
+            <li>Set <b>Trigger</b> to Kick.</li>
+            <li><b>Logic:</b> pick your kick track in the Side Chain menu at the top of the plugin. <b>Ableton:</b> open the device's Sidechain section and choose your kick track.</li>
+            <li>Turn <b>Threshold</b> until the KICK light flashes on every hit.</li>
+          </ol>
+        </details>
+      </div>
+      <div class="device" aria-hidden="true">
+        <header><span class="dn">Basement Side Pump</span><span class="by">Mutley</span></header>
+        <canvas id="pump"></canvas>
+        <div class="knobs">
+          <span class="knob"><i style="--r:-40deg"></i>Curve</span>
+          <span class="knob"><i style="--r:20deg"></i>Length</span>
+          <span class="knob"><i style="--r:95deg"></i>Mix</span>
+          <span class="knob"><i style="--r:-10deg"></i>Rate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div class="wrap grid">
+      <h2 class="big" id="book-h">Got a <em>basement?</em> Book me.</h2>
+      <div class="copy">
+        <p>Clubs, house parties, radio and back to backs. Send me a message on Instagram with the date, the venue and the vibe.</p>
+        <div class="handle">
+          <code id="ig-handle">@mutley_mutimer</code>
+          <button class="copybtn" id="copy-ig" type="button">Copy</button>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.instagram.com/mutley_mutimer/" target="_blank" rel="noopener"><span class="n">Instagram</span><span class="u">@mutley_mutimer</span></a></li>
+          <li><a href="https://www.youtube.com/@MutleyMutimer" target="_blank" rel="noopener"><span class="n">YouTube</span><span class="u">@MutleyMutimer</span></a></li>
+          <li><a href="https://www.mixcloud.com/MutleyMutimer/" target="_blank" rel="noopener"><span class="n">Mixcloud</span><span class="u">/MutleyMutimer</span></a></li>
+          <li><a href="https://soundcloud.com/mutleymutimer" target="_blank" rel="noopener"><span class="n">SoundCloud</span><span class="u">/mutleymutimer</span></a></li>
+          <li><a href="https://ra.co/dj/mutleymutimer" target="_blank" rel="noopener"><span class="n">Resident Advisor</span><span class="u">/dj/mutleymutimer</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mutley Mutimer · London</span>
+    <span>Played loud <span class="laser">✦</span> recorded live</span>
+  </div>
+</footer>
+
+<script>
+/* Track players: real waveform (peaks measured from the masters), click or drag to seek, one track at a time. */
+(function () {
+  var cs = getComputedStyle(document.documentElement);
+  var neon = cs.getPropertyValue('--neon').trim(), dim = cs.getPropertyValue('--smoke').trim(), ink = cs.getPropertyValue('--ink-dim').trim();
+  var tracks = [].slice.call(document.querySelectorAll('.track'));
+  function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
+  function draw(tr) {
+    var c = tr.querySelector('canvas'), a = tr.querySelector('audio');
+    var dpr = window.devicePixelRatio || 1, w = c.clientWidth, h = c.clientHeight;
+    if (!w) return;
+    if (c.width !== Math.round(w * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
+    var x = c.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, w, h);
+    var pk = tr._peaks || (tr._peaks = c.dataset.peaks.split(',').map(Number));
+    var n = Math.max(30, Math.min(pk.length, Math.floor(w / 4))), bw = w / n;
+    var prog = a.duration ? a.currentTime / a.duration : 0;
+    for (var i = 0; i < n; i++) {
+      var v = pk[Math.floor(i / n * pk.length)], amp = Math.max(.05, v) * (h / 2 - 2);
+      x.fillStyle = i / n < prog ? neon : (tr.classList.contains('playing') || prog > 0 ? ink : dim);
+      x.globalAlpha = i / n < prog ? 1 : .55;
+      x.fillRect(i * bw, h / 2 - amp, Math.max(1, bw - 1.5), amp * 2);
+    }
+    x.globalAlpha = 1;
+  }
+  tracks.forEach(function (tr) {
+    var a = tr.querySelector('audio'), btn = tr.querySelector('.play'), seek = tr.querySelector('.seek'), cur = tr.querySelector('.cur');
+    var name = tr.querySelector('h3').textContent;
+    btn.addEventListener('click', function () {
+      if (a.paused) {
+        tracks.forEach(function (o) { if (o !== tr) o.querySelector('audio').pause(); });
+        var p = a.play(); if (p && p.catch) p.catch(function () {});
+      } else a.pause();
+    });
+    a.addEventListener('play', function () { tr.classList.add('playing'); btn.setAttribute('aria-label', 'Pause ' + name); draw(tr); });
+    a.addEventListener('pause', function () { tr.classList.remove('playing'); btn.setAttribute('aria-label', 'Play ' + name); draw(tr); });
+    a.addEventListener('ended', function () { a.currentTime = 0; seek.value = 0; cur.textContent = '0:00'; draw(tr); });
+    a.addEventListener('timeupdate', function () { cur.textContent = fmt(a.currentTime); if (a.duration) seek.value = Math.round(a.currentTime / a.duration * 1000); draw(tr); });
+    seek.addEventListener('input', function () {
+      var go = function () { a.currentTime = seek.value / 1000 * a.duration; draw(tr); };
+      if (a.duration) go(); else { a.preload = 'metadata'; a.addEventListener('loadedmetadata', go, { once: true }); a.load(); }
+    });
+  });
+  function all() { tracks.forEach(draw); }
+  all(); window.addEventListener('resize', all);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(all);
+})();
+
+(function () {
+  var btn = document.getElementById('copy-ig'), code = document.getElementById('ig-handle');
+  btn.addEventListener('click', function () {
+    var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1600); };
+    var fallback = function () { var s = window.getSelection(), rg = document.createRange(); rg.selectNodeContents(code); s.removeAllRanges(); s.addRange(rg); btn.textContent = 'Selected'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('@mutley_mutimer').then(done, fallback); else fallback();
+  });
+})();
+/* Plugin: animated pump curve */
+(function () {
+  var c = document.getElementById('pump'); if (!c) return;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cs = getComputedStyle(document.documentElement);
+  var neon = cs.getPropertyValue('--neon').trim(), smoke = cs.getPropertyValue('--smoke').trim();
+  function gain(ph) { return ph < 0.04 ? 1 - ph / 0.04 * 0.92 : 0.08 + 0.92 * Math.pow(Math.min(1, (ph - 0.04) / 0.6), 1.8); }
+  function frame(t) {
+    var dpr = window.devicePixelRatio || 1, w = c.clientWidth, h = c.clientHeight;
+    if (c.width !== w * dpr) { c.width = w * dpr; c.height = h * dpr; }
+    var x = c.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, w, h);
+    var beats = 4, beatMs = 60000 / 128, off = reduce ? 0 : (t / beatMs) % 1;
+    x.strokeStyle = smoke; x.lineWidth = 1;
+    for (var b = 0; b <= beats; b++) { var bx = b / beats * w; x.beginPath(); x.moveTo(bx, 0); x.lineTo(bx, h); x.stroke(); }
+    x.beginPath();
+    for (var i = 0; i <= w; i++) { var ph = ((i / w) * beats + off) % 1, y = h - 10 - gain(ph) * (h - 22); i ? x.lineTo(i, y) : x.moveTo(i, y); }
+    x.lineTo(w, h); x.lineTo(0, h); x.closePath();
+    var g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(255,61,90,.35)'); g.addColorStop(1, 'rgba(255,61,90,0)');
+    x.fillStyle = g; x.fill();
+    x.beginPath();
+    for (i = 0; i <= w; i++) { ph = ((i / w) * beats + off) % 1; y = h - 10 - gain(ph) * (h - 22); i ? x.lineTo(i, y) : x.moveTo(i, y); }
+    x.strokeStyle = neon; x.lineWidth = 2; x.shadowColor = neon; x.shadowBlur = 10; x.stroke(); x.shadowBlur = 0;
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  window.addEventListener('resize', function () { if (reduce) requestAnimationFrame(frame); });
+
+})();
+</script>
+
+</body>
+</html>
